@@ -6,3 +6,12 @@ This Wiki doesn't cover all of the features for the RetroPie distribution, but y
 ## Whats included
 We have created a distro for the Game Boy Zero - Handheld Edition for you, all you need to do is burn a Micro SD card
 
+### Preinstalled
+If you are using the presintalled image, we have already set up
+- TFT display output
+  - FBTFT
+  - FBCP
+- Audio module
+  - USB audio output
+- RetroGame
+  - Buttons configuration
