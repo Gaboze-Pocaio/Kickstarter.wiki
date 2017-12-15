@@ -7,4 +7,4 @@
 
 [[ RetroPie ]]
 
-[[ Install ]]
+[[ Manual Installation ]]
