@@ -3,8 +3,8 @@
 
 [[ License ]]
 
-# RetroPie
+# RetroPi
 
-[[ RetroPie ]]
+[[ RetroPi - Overview ]]
 
-[[ Manual Installation ]]
+[[ RetroPi - Manual Installation ]]
