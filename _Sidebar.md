@@ -5,6 +5,6 @@
 
 # RetroPi
 
-[[ RetroPi - Overview ]]
+[ Overview ](RetroPi - Overview)
 
 [[ RetroPi - Manual Installation ]]
