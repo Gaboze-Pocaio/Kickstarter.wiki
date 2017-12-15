@@ -1,1 +1,0 @@
-Gameboy Zero - Handheld Edition
