@@ -6,3 +6,5 @@
 # RetroPie
 
 [[ RetroPie ]]
+
+[[ Install ]]
