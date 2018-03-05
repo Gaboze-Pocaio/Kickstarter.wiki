@@ -5,6 +5,9 @@
 <img src="images/logo.png" width="75%">
 
 ## Core PCB
+
+<img src="images/001.png">
+
 ### Features
 - 2.8" TFT LCD
 - Standard button layout interface
