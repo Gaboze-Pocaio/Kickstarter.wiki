@@ -17,4 +17,4 @@ If you are using the presintalled image, we have already set up
   - Buttons configuration
 
 ### Manual (from scratch) Installation
-Here you will be able to find the process of how to manually build the Game Boy Zero - Handheld Edition of the RetroPi image
+See the [SD Card](https://github.com/32teeth/Gameboy-Zero-Kickstarter/wiki/RetroPi---SD-Card) directions

@@ -9,8 +9,8 @@ This guide shows how to start with a blank SD Card
 3. When complete, put it in your Gameboy Zero's Raspberry Pi SD Slot
 4. Power up
 5. Initial boot may take between 30 and 45 seconds
-6. Select and run the Super Famicom Controller Test Program to test to buttons and sound 
+6. Select and run the Super Famicom Controller Test Program to test to buttons and sound
 
-## If all else fails. You can download the full blown, uncompressed file from here
+> If all else fails. You can download the full blown, uncompressed file from here
 [Full Image](http://32teeth.org/GBZH-12.14.img.zip)
 
