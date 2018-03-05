@@ -6,7 +6,7 @@
 
 ## Core PCB
 
-<img src="images/001.png">
+<img src="images/001.jpg">
 
 ### Features
 - 2.8" TFT LCD
