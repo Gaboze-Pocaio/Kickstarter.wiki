@@ -18,3 +18,7 @@
 # SD Card
 
 [[ RetroPi - SD Card ]]
+
+# Assembly
+
+[[ Assembly Guide ]]
