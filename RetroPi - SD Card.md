@@ -1,4 +1,3 @@
-# RetroPi SD Card
 > How to burn your SD Card properly
 
 This guide shows how to start with a blank SD Card
