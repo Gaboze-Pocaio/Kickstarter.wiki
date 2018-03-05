@@ -6,6 +6,7 @@
 # Board Layout
 
 [[ Board - Overview ]]
+
 [[ Board - Views ]]
 
 # RetroPi
