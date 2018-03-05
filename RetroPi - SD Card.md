@@ -1,3 +1,5 @@
+<img src="images/logo.png" width="75%">
+
 > How to burn your SD Card properly
 
 This guide shows how to start with a blank SD Card
