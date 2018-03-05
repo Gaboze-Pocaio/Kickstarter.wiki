@@ -37,4 +37,6 @@
 
 # Assembly
 
-[[ Assembly Guide ]]
+[[ Raspberry Pi ]]
+
+[[ Plexi Case ]]

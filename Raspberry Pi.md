@@ -1,5 +1,6 @@
-## General Assembly
-> Raspberry Pi Zero
+<img src="images/logo.png" width="75%">
+
+> Raspberry Pi Zero - General Assembly
 
 Once you have your Raspberry Pi Zero ready and in hand, there are two ways to mount it
 
