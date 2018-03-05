@@ -1,4 +1,5 @@
-## Outsides
+<img src="images/logo.png" width="75%">
+> Outsides
 <img src="images/001-overview.jpg">
 
 * **A** - 2.8" TFT LCD
@@ -7,7 +8,7 @@
 * **D** - Secondary Buttons *(start, select)*
 * **E** - Shoulder and Trigger Buttons *(L1, L2, R1, R2)*
 
-## Insides
+> Insides
 <img src="images/002-overview.jpg">
 
 * **A** - LiPo Battery Placement

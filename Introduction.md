@@ -1,8 +1,5 @@
-
-
-> This Wiki is meant to serve as guidelines for pretty much anything related to the *Game Boy Zero - Handheld Edition*
-
 <img src="images/logo.png" width="75%">
+> This Wiki is meant to serve as guidelines for pretty much anything related to the *Game Boy Zero - Handheld Edition*
 
 ## Core PCB
 
