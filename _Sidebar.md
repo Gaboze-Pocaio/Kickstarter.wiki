@@ -8,3 +8,7 @@
 [[ RetroPi - Overview ]]
 
 [[ RetroPi - Manual Installation ]]
+
+# SD Card
+
+[[ RetroPi - SD Card ]]
