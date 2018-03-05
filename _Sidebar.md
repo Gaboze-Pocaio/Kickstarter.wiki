@@ -12,6 +12,7 @@
 # RetroPi
 
 [[ RetroPi - Overview ]]
+
 [[ RetroPi - Manual Installation ]]
 
 [[ Step 1 ]]
