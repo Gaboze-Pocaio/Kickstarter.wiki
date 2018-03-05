@@ -1,12 +1,8 @@
-<img src="images/logo.png" width="75%">
 
-# Welcome
-> Looking for a no frills multi system emulator that fits in your pocket? Look no further! This is it, Gameboy Zero - Handheld Edition!!!
->
-> This project is a collaboration between  moosepr and  32teeth
 
-## Introduction
 > This Wiki is meant to serve as guidelines for pretty much anything related to the *Game Boy Zero - Handheld Edition*
+
+<img src="images/logo.png" width="75%">
 
 ## Core PCB
 ### Features

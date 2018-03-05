@@ -1,4 +1,3 @@
-# RetroPi Image
 > The Game Boy Zero - Handheld Edition is built specifically around the RetroPi and EmulationStation distributions for the Raspberry Pi Zero
 
 This Wiki doesn't cover all of the features for the RetroPi distribution, but you can always refer to their Wiki and Forums for advanced usage topics
