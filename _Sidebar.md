@@ -3,6 +3,10 @@
 
 [[ License ]]
 
+# Board Layout
+
+[[ Board - Overview ]]
+
 # RetroPi
 
 [[ RetroPi - Overview ]]
