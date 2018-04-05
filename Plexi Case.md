@@ -29,3 +29,15 @@ With the top screws removed:
 * Remove the protective glass
 * Follow the steps for the Partial Assembly, but add the full front plexi over the TFT
 * Enjoy
+
+
+### Visual Assembly
+
+|  Image    |  Description    |
+| ---- | ---- |
+|  <img src="images/plexi-case-screen.jpg">    | This one is optional and requires removal of the glass on the TFT *(<u>see **Full Assembly** section</u>)* the glass cover on the TFT should be protection enough for casual play |
+|  <img src="images/plexi-case-mid.jpg">    |    This is where you place the top shim and the dpad  |
+| **Top PCB** |   *The PCB with the screen*  |
+| **Bottom PCB** |   *The PCB with only buttons*   |
+|   <img src="images/plexi-case-bottom.jpg">   |   This is the bottom plexi layer   |
+
